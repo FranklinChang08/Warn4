@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+}
+
+.poppins {
+  font-family: "Poppins", sans-serif;
+}
+
+.bebas-neue {
+  font-family: "Bebas Neue", sans-serif;
+}
+
+.navbar .title {
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 2rem;
+}
+
+/* Mengatur ukuran scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+/* Track (jalur scroll) */
+::-webkit-scrollbar-track {
+  background: #F4F5F6;
+  border-radius: 10px;
+  padding: 2px;
+}
+
+/* Thumb (bagian yang digeser) */
+::-webkit-scrollbar-thumb {
+  background: black;
+  border-radius: 10px;
+}
+
+/* Saat hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+
+.navbar ul{
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    max-height: 1080px;
+    max-width: 1920px;
+}
+
+.hero h5 {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.hero h1 {
+    font-size: 7rem;
+    line-height: 7rem;
+}
+
+.hero .img-hero {
+    height: 700px;
+    position: absolute;
+    bottom: 0;
+    right: -450px;
+    z-index: -100;
+
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.2));
+}
+
+.our-team-title {
+  font-size: 10rem;
+}
+
+.line-team {
+  width: 100px;
+  height: 2px;
+  background-color: black;
+  padding: 2px;
+}
